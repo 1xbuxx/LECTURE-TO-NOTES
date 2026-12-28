@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lecture-to-notes"
+version = "0.1.0"
+description = "Record a class, get structured notes: topic, subtopics, definition, explanation, key points."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["lecture-notes", "transcription", "whisper", "study-tools",
+            "education", "ai-notes", "students", "groq", "gemini"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+]
+
+[project.scripts]
+lecture-to-notes = "lecture_to_notes:main"
+
+[tool.setuptools]
+py-modules = ["lecture_to_notes"]

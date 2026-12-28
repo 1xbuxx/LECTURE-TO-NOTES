@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="620" fill="#f4f7ff"/>
+<text x="60" y="70" font-size="42" font-weight="700" fill="#0b2a6b">Lecture-to-Notes</text>
+<text x="60" y="108" font-size="22" fill="#40557f">Raw class capture in. Clean structured notes out.</text>
+<rect x="60" y="150" width="470" height="390" rx="18" fill="#ffffff" stroke="#c9d6f2"/>
+<text x="90" y="200" font-size="24" font-weight="700" fill="#8a4b00">BEFORE — raw transcript</text>
+<g font-size="20" fill="#333">
+<text x="90" y="250">“so realism, realism is about</text>
+<text x="90" y="285">power, states want power and</text>
+<text x="90" y="320">survival, no world government,</text>
+<text x="90" y="355">anarchy, self-help, Morgenthau</text>
+<text x="90" y="390">said national interest, Waltz</text>
+<text x="90" y="425">structure, distribution of power,</text>
+<text x="90" y="460">lecturer said this will come</text>
+<text x="90" y="495">in the exam…”</text>
+</g>
+<text x="555" y="360" font-size="64" fill="#1663ff">→</text>
+<rect x="640" y="150" width="500" height="390" rx="18" fill="#ffffff" stroke="#1663ff" stroke-width="3"/>
+<text x="670" y="200" font-size="24" font-weight="700" fill="#1663ff">AFTER — structured notes</text>
+<g font-size="20" fill="#16233f">
+<text x="670" y="248" font-weight="700">Topic: Realism</text>
+<text x="670" y="290" font-weight="700">Subtopic: Core assumptions</text>
+<text x="695" y="328">• Anarchy: no world government</text>
+<text x="695" y="363">• Survival through self-help</text>
+<text x="695" y="398">• Power and national interest</text>
+<text x="670" y="448" font-weight="700">Subtopic: Key thinkers</text>
+<text x="695" y="486">• Morgenthau — national interest</text>
+<text x="695" y="521">• Waltz — structure of the system</text>
+</g>
+</svg>

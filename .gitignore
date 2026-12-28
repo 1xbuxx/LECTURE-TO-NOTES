@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+notes.md
+*.m4a
+*.mp3
+*.wav

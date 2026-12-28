@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="420" fill="#f4f7ff"/>
+<text x="60" y="70" font-size="38" font-weight="700" fill="#0b2a6b">How it works</text>
+<g font-size="21" fill="#16233f" text-anchor="middle">
+<rect x="50" y="130" width="230" height="150" rx="16" fill="#fff" stroke="#c9d6f2"/>
+<text x="165" y="185" font-weight="700">Capture</text>
+<text x="165" y="220">Recording · Picture</text>
+<text x="165" y="250">PDF · Transcript</text>
+<text x="300" y="220" font-size="44" fill="#1663ff">→</text>
+<rect x="345" y="130" width="230" height="150" rx="16" fill="#1663ff"/>
+<text x="460" y="195" font-weight="700" fill="#fff">Lecture-to-Notes</text>
+<text x="460" y="232" fill="#dbe8ff">transcribe · structure</text>
+<text x="595" y="220" font-size="44" fill="#1663ff">→</text>
+<rect x="640" y="130" width="230" height="150" rx="16" fill="#fff" stroke="#c9d6f2"/>
+<text x="755" y="185" font-weight="700">Structured notes</text>
+<text x="755" y="220">Topic · Subtopics</text>
+<text x="755" y="250">Definition · Key points</text>
+<text x="890" y="220" font-size="44" fill="#1663ff">→</text>
+<rect x="935" y="130" width="215" height="150" rx="16" fill="#fff" stroke="#c9d6f2"/>
+<text x="1042" y="185" font-weight="700">Study</text>
+<text x="1042" y="220">Revise · Exam-ready</text>
+<text x="1042" y="250">Markdown out</text>
+</g>
+<text x="60" y="350" font-size="20" fill="#40557f">Free-tier friendly: Groq or Gemini key optional — text, PDF and transcript restructure works offline.</text>
+</svg>
