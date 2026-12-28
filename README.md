@@ -3,7 +3,7 @@
 **Record a class. Get structured notes.** Topic, subtopics, definition,
 explanation, key points — instead of a wall of transcript.
 
-Built by a broke college student (International Relations, Nigeria) who
+Built by MIDE, an International Relations student in Nigeria who
 listens in class instead of writing, then needs clean notes at exam time.
 Extracted from [Companion by MIDE](https://github.com/1xbuxx/companion),
 the study partner this little tool feeds into.
